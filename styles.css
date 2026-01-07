@@ -22,9 +22,47 @@ body h1{
     text-align: center;
 }
 
+.placeholder-box {
+    background-color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #666;
+    font-size: 18px;
+}
+
+.photo-carousel {
+    width: 270px;
+    height: 320px;
+    position: relative;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.carousel-image {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: all 0.5s ease-in-out;
+    border-radius: 10px;
+}
+
+
+.placeholder-box {
+    background-color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #666;
+    font-size: 18px;
+}
+
 #intro {
     padding: 60px 40px;
-    max-width: 900px;
+    max-width: 700px;
     margin: 0 auto;
 
 }
@@ -34,7 +72,7 @@ body h1{
     justify-content: space-between;
     align-items: flex-start;
     gap: 60px;
-    max-width: 1200px;
+    max-width: 800px;
 }
 
 .intro-text{
@@ -76,3 +114,80 @@ body h1{
     font-size: 18px;
 }
 
+.projects-container {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.project-card {
+    background-color: #1a2332;
+    border-radius: 12px;
+    padding: 25px;
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.project-video {
+    width: 100%;
+    height: 280px;
+    background-color: #0a0f1a;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    color: #666;
+    font-size: 18px;
+}
+
+.project-video video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.project-info h3 {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    color: #cccccc;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.project-tags {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.tag {
+    background-color: #2d3e50;
+    color: #64b5f6;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+#projects-section {
+    padding: 60px 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+#projects-section h1 {
+    text-align: center;
+    font-size: 48px;
+    margin-bottom: 50px;
+    color: white;
+}
